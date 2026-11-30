@@ -1,6 +1,6 @@
 {
-  "generated": "2026-06-12 02:00 UTC",
-  "n_tested": 86,
+  "generated": "2026-11-30 20:46 UTC",
+  "n_tested": 92,
   "n_survivors": 0,
   "bar": "net_bps_test > 0 on BOTH venues at 5 bps cost, no look-ahead",
   "results": [
@@ -354,6 +354,21 @@
       "min_net_5bps": -4.973,
       "win_test_bus": 0.5051,
       "bets_test_bus": 23730,
+      "survives_2bps": false,
+      "survives_5bps": false,
+      "lookahead_flag": false,
+      "survives": false
+    },
+    {
+      "strategy": "absorption_fade",
+      "family": "ai_proposed",
+      "file": "ai_proposed.py",
+      "bus_net_2bps": -1.976,
+      "cb_net_2bps": -1.569,
+      "min_net_2bps": -1.976,
+      "min_net_5bps": -4.976,
+      "win_test_bus": 0.4858,
+      "bets_test_bus": 3211,
       "survives_2bps": false,
       "survives_5bps": false,
       "lookahead_flag": false,
@@ -742,6 +757,21 @@
       "survives": false
     },
     {
+      "strategy": "effort_result_breakdown",
+      "family": "ai_proposed",
+      "file": "ai_proposed.py",
+      "bus_net_2bps": -0.915,
+      "cb_net_2bps": -2.18,
+      "min_net_2bps": -2.18,
+      "min_net_5bps": -5.18,
+      "win_test_bus": 0.5292,
+      "bets_test_bus": 12261,
+      "survives_2bps": false,
+      "survives_5bps": false,
+      "lookahead_flag": false,
+      "survives": false
+    },
+    {
       "strategy": "mrvf_12_2.0",
       "family": "builtin_grid",
       "file": "",
@@ -914,6 +944,36 @@
       "survives": false
     },
     {
+      "strategy": "volofvol_regime_switch",
+      "family": "ai_proposed",
+      "file": "ai_proposed.py",
+      "bus_net_2bps": -2.461,
+      "cb_net_2bps": -1.973,
+      "min_net_2bps": -2.461,
+      "min_net_5bps": -5.461,
+      "win_test_bus": 0.4837,
+      "bets_test_bus": 54670,
+      "survives_2bps": false,
+      "survives_5bps": false,
+      "lookahead_flag": false,
+      "survives": false
+    },
+    {
+      "strategy": "interbar_information_regime",
+      "family": "ai_proposed",
+      "file": "ai_proposed.py",
+      "bus_net_2bps": -2.476,
+      "cb_net_2bps": -2.083,
+      "min_net_2bps": -2.476,
+      "min_net_5bps": -5.476,
+      "win_test_bus": 0.496,
+      "bets_test_bus": 17901,
+      "survives_2bps": false,
+      "survives_5bps": false,
+      "lookahead_flag": false,
+      "survives": false
+    },
+    {
       "strategy": "momentum_48",
       "family": "builtin_grid",
       "file": "",
@@ -953,6 +1013,36 @@
       "bets_test_bus": 56360,
       "survives_2bps": false,
       "survives_5bps": false,
+      "survives": false
+    },
+    {
+      "strategy": "semivariance_asymmetry",
+      "family": "ai_proposed",
+      "file": "ai_proposed.py",
+      "bus_net_2bps": -2.83,
+      "cb_net_2bps": -2.003,
+      "min_net_2bps": -2.83,
+      "min_net_5bps": -5.83,
+      "win_test_bus": 0.4628,
+      "bets_test_bus": 19823,
+      "survives_2bps": false,
+      "survives_5bps": false,
+      "lookahead_flag": false,
+      "survives": false
+    },
+    {
+      "strategy": "liquidity_gated_momentum",
+      "family": "ai_proposed",
+      "file": "ai_proposed.py",
+      "bus_net_2bps": -2.964,
+      "cb_net_2bps": -2.053,
+      "min_net_2bps": -2.964,
+      "min_net_5bps": -5.964,
+      "win_test_bus": 0.4705,
+      "bets_test_bus": 24022,
+      "survives_2bps": false,
+      "survives_5bps": false,
+      "lookahead_flag": false,
       "survives": false
     },
     {
