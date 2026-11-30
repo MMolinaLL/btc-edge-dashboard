@@ -458,3 +458,4 @@
 {"t": "2026-11-28 15:10 UTC", "headline": "38 bets net -1.66 bps/bet (-63 bps total); gross ~1.3 bps vs ~4 bps expected. Thin, marginal, flat signal.", "alert_level": "watch"}
 {"t": "2026-11-29 02:51 UTC", "headline": "38 bets net -1.66 bps/bet (-63 bps total); gross ~1.3 bps vs ~4 bps expected. Marginal, underperforming.", "alert_level": "watch"}
 {"t": "2026-11-29 15:12 UTC", "headline": "38 bets, net -1.66 bps/bet (-63 bps total); no new trades since last check. Still marginal/underperforming.", "alert_level": "watch"}
+{"t": "2026-11-30 03:10 UTC", "headline": "38 bets, net -1.66 bps/bet (-63 bps total); gross edge running below the ~4 bps hoped-for. Signal flat.", "alert_level": "watch"}
