@@ -1,15 +1,15 @@
-# 🟡 38 bets, net -1.66 bps/bet (-63 bps total); gross ~+1.3 bps, below the ~4 bps hoped-for. Recent 18-bet window gross negative. Signal flat.
+# 🟡 38 bets, net -1.66 bps/bet (-63 bps total); gross ~+1.3 bps vs ~4 hoped. Recent 16-bet window gross negative. Signal flat.
 
-_Updated 2026-12-03 16:20 UTC · model claude-opus-4-8_
+_Updated 2026-12-04 10:57 UTC · model claude-opus-4-8_
 
-> **WATCH:** Rolling 18-bet window is net -14 bps/bet and gross-negative (-11 bps); edge is running below expectation on a trending, MR-unfriendly tape. Not yet alert-grade, but worth close watching.
+> **WATCH:** Gross edge running ~+1.3 bps/bet, well below the ~4 bps needed to clear costs; latest 16-bet window is gross-negative amid a hostile downtrend. Not a confirmed breakdown, but no sign of the hoped-for edge.
 
-**Regime:** BTC has slid to ~$54k from mid-$80s highs over recent months — a sustained downtrend with high volatility, structurally hostile to a mean-reversion fade. Signal is currently flat (0).
+**Regime:** BTC has slid to ~$51k from mid-$80s highs over recent months — a sustained, volatile downtrend that is structurally hostile to a mean-reversion fade. Signal is currently flat (0).
 
-**How it's doing:** Over the full live ledger of 38 resolved trades, the strategy is averaging **-1.66 bps per bet (-63 bps total)** with a **36.8% win rate**. Backing out the ~3 bps assumed cost, gross edge is only about **+1.3 bps/bet** — positive, but well short of the ~4 bps the research hoped for and barely above the ~3.9 bps breakeven cost. In plain terms: on paper it's roughly a coin-flip that's slightly net-negative after fees.
+**How it's doing:** Over 38 resolved trades the strategy is net **-1.66 bps/bet** (-63 bps cumulative), winning just **36.8%** of the time. Backing out the assumed 3 bps cost, the *gross* edge is only about **+1.3 bps/bet** — positive, but far short of the ~4 bps we hoped for and already below the ~3.9 bps it needs just to break even. The most recent 16-bet window is actually **gross-negative** (~-1 bps/bet before costs).
 
-**What changed vs last time:** Not much. Trade count is still 38 (no new fills resolved), so the headline numbers are unchanged. The one thing to flag is the **recent 18-bet window**, which is **gross-negative (-11 bps/bet, -14 bps after cost)** — the fade has been getting run over, consistent with BTC's persistent slide to ~$54k. Note several recent losers were buy-the-dip signals (+1) during that fall.
+**What changed vs last time:** Very little. The sample grew slightly, the signal is still flat, and the picture is unchanged: a marginal gross edge that costs eat, with a soft recent patch. We remain at **watch**, not alert.
 
-**What the numbers do and don't tell us:** 38 trades is still a thin sample for a signal with a tiny expected edge; a handful of big moves (e.g. +49, +25, -37 bps) dominate the tally, so swings are mostly noise. We cannot yet conclude the edge is dead — but we also have zero evidence it's net-profitable. Separately, the broader edge search found **0 survivors** passing the two-venue, 5 bps bar.
+**What the numbers do/don't tell us:** 38 trades is still a *thin* sample — individual bets swing from -37 to +49 bps, so the mean is noisy and a handful of trades move it. We cannot yet distinguish 'genuinely dead' from 'unlucky draw.' What's more telling is the regime: BTC is in a sustained, high-vol downtrend (now ~$51k), exactly the environment where fading extremes gets run over. The independent edge search also found **0 survivors** passing the real-cost bar.
 
-**Bottom line:** Marginal-to-unprofitable, as expected, and currently facing a hostile trending regime. No guaranteed profit here. Keep running in observation mode; escalate to alert only if dozens more trades stay materially negative.
+**Bottom line:** Consistent with prior expectations, this signal looks marginal and likely **not net-profitable after costs** — and the recent window leans negative. No evidence of an edge worth trading, but not yet a statistically decisive breakdown. Keep monitoring; do not scale up.
