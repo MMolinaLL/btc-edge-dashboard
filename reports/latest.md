@@ -1,15 +1,15 @@
-# 🟡 38 bets, net -1.66 bps/bet (-63 bps total); gross ~+1.3 bps vs ~4 hoped. Recent 16-bet window gross negative. Signal flat.
+# 🟡 38 bets, net -1.66 bps/bet (-63 bps total); gross ~+1.3 bps vs ~4 hoped. Recent 16-bet window now gross-negative. Flat.
 
-_Updated 2026-12-04 10:57 UTC · model claude-opus-4-8_
+_Updated 2026-12-04 21:50 UTC · model claude-opus-4-8_
 
-> **WATCH:** Gross edge running ~+1.3 bps/bet, well below the ~4 bps needed to clear costs; latest 16-bet window is gross-negative amid a hostile downtrend. Not a confirmed breakdown, but no sign of the hoped-for edge.
+> **WATCH:** Recent 16-bet window is gross-negative (-6.9 bps); full-sample gross edge has thinned to ~1.3 bps, well below the ~4 bps needed. Keep monitoring; not yet a confirmed breakdown.
 
-**Regime:** BTC has slid to ~$51k from mid-$80s highs over recent months — a sustained, volatile downtrend that is structurally hostile to a mean-reversion fade. Signal is currently flat (0).
+**Regime:** BTC has fallen further to ~$48k from mid-$80s highs — a sustained, volatile downtrend that is structurally hostile to a mean-reversion fade. Signal is currently flat (0).
 
-**How it's doing:** Over 38 resolved trades the strategy is net **-1.66 bps/bet** (-63 bps cumulative), winning just **36.8%** of the time. Backing out the assumed 3 bps cost, the *gross* edge is only about **+1.3 bps/bet** — positive, but far short of the ~4 bps we hoped for and already below the ~3.9 bps it needs just to break even. The most recent 16-bet window is actually **gross-negative** (~-1 bps/bet before costs).
+**How it's doing:** Over 38 resolved live trades the strategy is slightly in the red: net **-1.66 bps/bet**, **-63 bps total**, winning just **36.8%** of bets. Backing out the 3 bps assumed cost, gross edge is about **+1.3 bps/bet** — positive, but well short of the ~4 bps we hoped for and below the ~3.9 bps it costs to trade. In plain terms: not clearly profitable after costs.
 
-**What changed vs last time:** Very little. The sample grew slightly, the signal is still flat, and the picture is unchanged: a marginal gross edge that costs eat, with a soft recent patch. We remain at **watch**, not alert.
+**What changed vs last time:** Little improvement. The latest 16-bet window is now **gross-negative** (-6.9 bps before costs, -9.9 bps after). That means even ignoring fees, recent fills have lost money — a worse sign than a thin-but-positive gross. BTC has slid further (to ~$48k), extending the trend regime that works against fading moves.
 
-**What the numbers do/don't tell us:** 38 trades is still a *thin* sample — individual bets swing from -37 to +49 bps, so the mean is noisy and a handful of trades move it. We cannot yet distinguish 'genuinely dead' from 'unlucky draw.' What's more telling is the regime: BTC is in a sustained, high-vol downtrend (now ~$51k), exactly the environment where fading extremes gets run over. The independent edge search also found **0 survivors** passing the real-cost bar.
+**What the numbers do and don't tell us:** The strategy trades only ~1-2% of candles, so 38 bets is still a *small* sample — a handful of big losers (e.g. -36.7 bps, -28.1 bps) dominate the total. We cannot statistically distinguish 'broken' from 'unlucky in a hostile regime' yet. Separately, the broader edge search found **zero survivors** meeting the stricter 5 bps/two-venue bar — consistent with this being a marginal signal at best.
 
-**Bottom line:** Consistent with prior expectations, this signal looks marginal and likely **not net-profitable after costs** — and the recent window leans negative. No evidence of an edge worth trading, but not yet a statistically decisive breakdown. Keep monitoring; do not scale up.
+**Bottom line:** No edge visible net of costs, and the recent window has turned gross-negative. That warrants a **watch**, not a shutdown — the sample is still too thin and the regime too unfavorable to declare the edge dead. No profit should be assumed.
