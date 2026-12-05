@@ -465,3 +465,4 @@
 {"t": "2026-12-03 16:20 UTC", "headline": "38 bets, net -1.66 bps/bet (-63 bps total); gross ~+1.3 bps, below the ~4 bps hoped-for. Recent 18-bet window gross negative. Signal flat.", "alert_level": "watch"}
 {"t": "2026-12-04 10:57 UTC", "headline": "38 bets, net -1.66 bps/bet (-63 bps total); gross ~+1.3 bps vs ~4 hoped. Recent 16-bet window gross negative. Signal flat.", "alert_level": "watch"}
 {"t": "2026-12-04 21:50 UTC", "headline": "38 bets, net -1.66 bps/bet (-63 bps total); gross ~+1.3 bps vs ~4 hoped. Recent 16-bet window now gross-negative. Flat.", "alert_level": "watch"}
+{"t": "2026-12-05 03:22 UTC", "headline": "38 bets, net -1.66 bps/bet (-63 bps total); recent 16-bet window gross-negative (-6.9 bps). Degradation watch holds. Flat.", "alert_level": "watch"}
