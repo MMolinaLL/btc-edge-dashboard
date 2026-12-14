@@ -479,3 +479,4 @@
 {"t": "2026-12-12 06:57 UTC", "headline": "38 bets net -1.66 bps/bet (-63 total); recent 13-window gross -10 bps is negative, not just costs. Watch holds.", "alert_level": "watch"}
 {"t": "2026-12-13 05:30 UTC", "headline": "Still 38 bets, net -1.66 bps/bet (-63 total); no new trades since last check. Watch holds.", "alert_level": "watch"}
 {"t": "2026-12-13 20:59 UTC", "headline": "Unchanged at 38 bets, net -1.66 bps/bet (-63 total); signal flat, no new trades. Watch holds.", "alert_level": "watch"}
+{"t": "2026-12-14 09:52 UTC", "headline": "Still 38 bets, net -1.66 bps/bet (-63 total); no new trades, signal flat. Watch holds.", "alert_level": "watch"}
