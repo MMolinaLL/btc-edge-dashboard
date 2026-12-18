@@ -486,3 +486,4 @@
 {"t": "2026-12-17 12:31 UTC", "headline": "Unchanged: 38 resolved bets, net -1.66 bps/bet (-63 total). Signal flat, no new trades. Watch holds.", "alert_level": "watch"}
 {"t": "2026-12-17 18:51 UTC", "headline": "Unchanged: 38 resolved bets, net -1.66 bps/bet (-63 total). Signal flat, no new trades. Watch holds.", "alert_level": "watch"}
 {"t": "2026-12-18 01:15 UTC", "headline": "Unchanged: 38 resolved bets, net -1.66 bps/bet (-63 total). Signal flat, no new trades. Watch holds.", "alert_level": "watch"}
+{"t": "2026-12-18 12:06 UTC", "headline": "Still 38 resolved bets, net -1.66 bps/bet (-63 total); signal flat, no new trades since last check. Watch holds.", "alert_level": "watch"}
