@@ -1,6 +1,6 @@
 {
-  "generated": "2026-06-12 02:00 UTC",
-  "n_tested": 86,
+  "generated": "2026-12-21 17:31 UTC",
+  "n_tested": 92,
   "n_survivors": 0,
   "bar": "net_bps_test > 0 on BOTH venues at 5 bps cost, no look-ahead",
   "results": [
@@ -252,6 +252,21 @@
       "bets_test_bus": 22590,
       "survives_2bps": false,
       "survives_5bps": false,
+      "survives": false
+    },
+    {
+      "strategy": "volvol_instability_fade",
+      "family": "ai_proposed",
+      "file": "ai_proposed.py",
+      "bus_net_2bps": -0.635,
+      "cb_net_2bps": -1.907,
+      "min_net_2bps": -1.907,
+      "min_net_5bps": -4.907,
+      "win_test_bus": 0.5341,
+      "bets_test_bus": 11225,
+      "survives_2bps": false,
+      "survives_5bps": false,
+      "lookahead_flag": false,
       "survives": false
     },
     {
@@ -596,6 +611,21 @@
       "survives": false
     },
     {
+      "strategy": "variance_ratio_regime",
+      "family": "ai_proposed",
+      "file": "ai_proposed.py",
+      "bus_net_2bps": -0.504,
+      "cb_net_2bps": -2.083,
+      "min_net_2bps": -2.083,
+      "min_net_5bps": -5.083,
+      "win_test_bus": 0.5409,
+      "bets_test_bus": 42108,
+      "survives_2bps": false,
+      "survives_5bps": false,
+      "lookahead_flag": false,
+      "survives": false
+    },
+    {
       "strategy": "ac_lag_combo",
       "family": "autocorr_lagged",
       "file": "autocorr_lagged.py",
@@ -666,6 +696,21 @@
       "survives_5bps": false,
       "lookahead_flag": true,
       "lookahead_kind": "negative-shift",
+      "survives": false
+    },
+    {
+      "strategy": "realized_skew_reversal",
+      "family": "ai_proposed",
+      "file": "ai_proposed.py",
+      "bus_net_2bps": -1.976,
+      "cb_net_2bps": -2.124,
+      "min_net_2bps": -2.124,
+      "min_net_5bps": -5.124,
+      "win_test_bus": 0.5097,
+      "bets_test_bus": 19646,
+      "survives_2bps": false,
+      "survives_5bps": false,
+      "lookahead_flag": false,
       "survives": false
     },
     {
@@ -782,6 +827,21 @@
       "bets_test_bus": 8022,
       "survives_2bps": false,
       "survives_5bps": false,
+      "survives": false
+    },
+    {
+      "strategy": "impact_asymmetry_direction",
+      "family": "ai_proposed",
+      "file": "ai_proposed.py",
+      "bus_net_2bps": -2.204,
+      "cb_net_2bps": -2.116,
+      "min_net_2bps": -2.204,
+      "min_net_5bps": -5.204,
+      "win_test_bus": 0.4918,
+      "bets_test_bus": 20056,
+      "survives_2bps": false,
+      "survives_5bps": false,
+      "lookahead_flag": false,
       "survives": false
     },
     {
@@ -908,6 +968,21 @@
       "min_net_5bps": -5.418,
       "win_test_bus": 0.4938,
       "bets_test_bus": 32447,
+      "survives_2bps": false,
+      "survives_5bps": false,
+      "lookahead_flag": false,
+      "survives": false
+    },
+    {
+      "strategy": "jump_vs_diffusion_fade",
+      "family": "ai_proposed",
+      "file": "ai_proposed.py",
+      "bus_net_2bps": 1.974,
+      "cb_net_2bps": -2.461,
+      "min_net_2bps": -2.461,
+      "min_net_5bps": -5.461,
+      "win_test_bus": 0.6192,
+      "bets_test_bus": 1691,
       "survives_2bps": false,
       "survives_5bps": false,
       "lookahead_flag": false,
@@ -1065,6 +1140,21 @@
       "min_net_5bps": -6.243,
       "win_test_bus": 0.4432,
       "bets_test_bus": 3486,
+      "survives_2bps": false,
+      "survives_5bps": false,
+      "lookahead_flag": false,
+      "survives": false
+    },
+    {
+      "strategy": "kyle_lambda_gated_momentum",
+      "family": "ai_proposed",
+      "file": "ai_proposed.py",
+      "bus_net_2bps": -3.254,
+      "cb_net_2bps": -1.934,
+      "min_net_2bps": -3.254,
+      "min_net_5bps": -6.254,
+      "win_test_bus": 0.4667,
+      "bets_test_bus": 29023,
       "survives_2bps": false,
       "survives_5bps": false,
       "lookahead_flag": false,
