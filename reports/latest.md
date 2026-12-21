@@ -1,15 +1,18 @@
-# 🟡 Still 38 resolved bets, net -1.66 bps/bet (-63 total); signal flat at $45.9k. Watch holds.
+# 🟡 38 resolved bets unchanged, net -1.66 bps/bet (-63 total); signal flat at $45k. Watch holds.
 
-_Updated 2026-12-21 00:56 UTC · model claude-opus-4-8_
+_Updated 2026-12-21 14:28 UTC · model claude-opus-4-8_
 
-> **WATCH:** Cumulative net modestly negative (-63 bps over 38 bets) and regime stays hostile to mean-reversion; not yet a statistically clear breakdown, but worth monitoring.
+> **WATCH:** Live net stuck negative (-1.66 bps/bet over 38 trades); below the marginal edge expected. Not a full breakdown, but no evidence of a profitable edge.
 
-**Regime:** BTC ~$45.9k, well below the $77-86k band where almost every logged trade fired — a sustained downtrend that is structurally unfriendly to a fade/mean-reversion signal. Signal currently flat (0).
+**Regime:** BTC ~$45k, far below the $77-86k band where nearly all logged trades fired — a sustained downtrend that is structurally unfriendly to a fade/mean-reversion signal. Signal currently flat (0).
 
-**What's happening:** Nothing new since last check. The ledger still shows 38 resolved bets, win rate 36.8%, averaging **-1.66 bps per bet** (-63 bps cumulative). The latest rolling window is just 4 bets (net -3.7 bps) — pure noise. The live signal is flat (0), so no new trades are firing.
+**How it's doing:** No change since last check. The ledger still shows 38 resolved trades, a 36.8% win rate, and a mean of **-1.66 bps per bet** (-63 bps cumulative). The tiny 4-bet recent window reads +9.6 bps net, but four trades tell us essentially nothing — that's noise, not a turnaround.
 
-**What changed vs last time:** Essentially unchanged. Price drifted from ~$46.7k to ~$45.9k, keeping BTC far below the $77-86k zone where nearly all historical trades occurred.
+**What changed vs last time:** Practically nothing. Same 38 trades, same totals; price drifted and the signal is flat (0), so no new bets resolved.
 
-**What the numbers do and don't tell us:** Backing out cost (3 bps), the implied *gross* edge here is ~+1.3 bps/bet — positive, but below the ~4 bps the strategy was validated at, and after costs it's net-negative. Critically, with only 38 trades and individual outcomes swinging from -37 to +49 bps, the -1.66 bps average sits within roughly one standard error of zero. That means we **cannot** distinguish this from 'marginal edge, bad luck' versus 'edge has decayed.' The sample is still too thin for a verdict.
+**What the numbers do say:** Over 38 live trades the strategy has been slightly money-losing, not profitable. Backing out the 3 bps cost, gross edge is running ~1.3 bps/bet — below the ~4 bps gross seen in validation and under the ~3.9 bps breakeven. The edge search also found **zero** survivors clearing the stricter 5-bps/two-venue bar, consistent with this being a marginal-at-best signal.
 
-**Bottom line:** This was always a marginal, likely-not-net-profitable signal (breakeven ~3.9 bps), and the broader edge search found **zero survivors** passing a 5-bps two-venue bar. Live results are consistent with that: slightly underwater, in a regime that disfavors the setup. No panic, no profit promise — keep it on **watch** and let the sample grow.
+**What they don't say:** 38 trades is still a small sample for a signal with a sub-4-bps edge; a handful of large moves (e.g. the -36.7 and +48.7 bps trades) dominate. Almost every trade fired at $77-86k, so we have little data on how it behaves at today's $45k levels.
+
+**Bottom line:** Live results remain mildly negative and consistent with 'marginal, probably not net-profitable after costs.' Nothing here justifies hype or panic — keep it on watch, don't scale it up.
+
