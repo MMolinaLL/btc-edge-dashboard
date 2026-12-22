@@ -498,3 +498,4 @@
 {"t": "2026-12-21 14:28 UTC", "headline": "38 resolved bets unchanged, net -1.66 bps/bet (-63 total); signal flat at $45k. Watch holds.", "alert_level": "watch"}
 {"t": "2026-12-22 03:03 UTC", "headline": "38 resolved bets flat since last check: net -1.66 bps/bet (-63 total), win 37%; signal idle at $45k.", "alert_level": "watch"}
 {"t": "2026-12-22 13:37 UTC", "headline": "38 bets net -1.66 bps/bet (-63 total), win 37% \u2014 marginal as expected; recent 6 slightly positive; signal idle at $45k.", "alert_level": "watch"}
+{"t": "2026-12-22 20:14 UTC", "headline": "38 bets net -1.66 bps/bet (-63 total), win 37% \u2014 marginal as predicted; last 6 modestly positive; signal idle at $45k.", "alert_level": "none"}
