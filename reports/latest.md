@@ -1,13 +1,13 @@
-# 🟢 39 trades net -1.75 bps/bet (-68 total), win 36% — marginal/negative as predicted; last 14 net +6 bps but sample tiny; signal idle at $47k.
+# 🟢 39 trades net -1.75 bps/bet (-68 total), win 36% — marginal/negative as predicted; last 13 net +2.7 bps; signal idle at $47k.
 
-_Updated 2026-12-23 01:58 UTC · model claude-opus-4-8_
+_Updated 2026-12-23 13:13 UTC · model claude-opus-4-8_
 
-**Regime:** BTC near $47k sits well below the $77-86k band where nearly every logged trade fired; the signal is currently flat (0). Mean-reversion fades remain structurally hard in this environment, and edge-search survivors remain 0.
+**Regime:** BTC near $47k sits far below the $77-86k band where nearly every logged trade fired; the signal is currently flat (0). Mean-reversion fades remain structurally hard, and edge-search survivors are still 0.
 
-**How it's doing.** Over the full live ledger of 39 resolved trades, the strategy is net **-1.75 bps/bet** (-68.1 bps total) with a **36%** win rate. That is below breakeven and consistent with the pre-registered warning: the edge is tiny (~4 bps gross vs ~3.9 bps cost) and likely *not* net-profitable after realistic costs. Nothing here contradicts that honest baseline.
+**How it's doing.** The full live ledger now shows 39 resolved trades at a mean of **-1.75 bps/bet** (-68.1 bps cumulative) with a **36% win rate**. That is squarely in line with the pre-registered warning: this signal's gross edge (~4 bps) barely covers trading costs (~3.9 bps breakeven), so a small net-negative result after costs is exactly what we'd expect, not a surprise failure.
 
-**What changed.** The rolling 14-bet window is net **+5.97 bps/bet** (gross +8.97, win 57%) — modestly positive, a touch better than last update's last-6 read. But 14 trades is noise, not evidence; a couple of lucky fades (e.g. +48.7 and +25.9 bps) swing the whole window. Don't read a turnaround into it.
+**What changed vs last time.** Essentially nothing structural. The ledger total (39 trades, -68 bps) is unchanged from the prior read. The rolling window reads a modest **+2.7 bps net over 13 bets** (5.7 gross minus 3.0 cost) — a hair better than last update's +6 over 14, but this is a *tiny, noisy* slice and should not be read as recovery. The signal is currently **flat (0)** with BTC at ~$47.2k.
 
-**What the numbers do and don't tell us.** They confirm the strategy is *marginal at best* — the honest expectation all along. They do **not** show a fresh breakdown worth pausing for, nor a recovery worth trusting. With only ~1-2% of candles trading, the sample grows slowly and remains too thin for firm conclusions. The independent edge search still finds **0 survivors** at a 5 bps cost bar on both venues.
+**What the numbers do and don't tell us.** They confirm the strategy is marginal-to-negative, as designed-tested. They do **not** establish a clean 'edge has broken' story: 39 trades is too few to separate a weak-but-real edge from noise, and most fills occurred in an $77-86k regime unlike today's $47k. Edge-search survivors remain **0** at the 5-bps bar.
 
-**Bottom line.** Performing roughly as predicted: unprofitable-to-marginal after costs, no sudden degradation. The signal is idle at $47k, far from the $77-86k regime where it historically fired, so little new data is accruing. No action needed; no profit should be assumed.
+**Bottom line.** Behaving as predicted: selective, slow-accumulating, and likely not net-profitable after realistic costs. No degradation alert warranted — but no evidence of profitability either. Keep logging; don't deploy capital expecting positive returns.
