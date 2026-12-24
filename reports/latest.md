@@ -1,13 +1,13 @@
-# 🟢 39 trades net -1.75 bps/bet (-68 total), win 36%; rolling 14-bet window +3.7 bps net — marginal as predicted; signal idle at $47k.
+# 🟢 39 trades net -1.75 bps/bet (-68 total), win 36%; rolling 14-bet window still +2.9 bps net — marginal as expected; signal idle at $47k.
 
-_Updated 2026-12-23 19:47 UTC · model claude-opus-4-8_
+_Updated 2026-12-24 02:17 UTC · model claude-opus-4-8_
 
-**Regime:** BTC near $47k sits far below the $77-86k band where almost every logged trade fired; the signal is currently flat (0). Mean-reversion fades remain structurally marginal, and edge-search survivors are still 0.
+**Regime:** BTC near $47k sits far below the $77-86k band where nearly every logged trade fired, and the signal is currently flat (0). Fade-the-extreme mean reversion stays structurally marginal; edge-search survivors remain 0.
 
-**Where it stands.** The full live ledger is 39 resolved trades averaging **-1.75 bps/bet** (total **-68 bps**), with a **36% win rate**. That is slightly negative and fully consistent with the pre-registered warning: gross edge is only ~4 bps while realistic costs (~3.9 bps) eat it, so this signal is *not* expected to be net-profitable. Nothing here contradicts that.
+**How it's doing.** Nothing material changed since last check: the ledger still shows 39 resolved trades, win rate 35.9%, averaging **-1.75 bps per bet** for a cumulative **-68 bps**. The more recent rolling 14-bet window is modestly positive at **+2.9 bps net** (win 57%), down slightly from the +3.7 bps noted last time. No new trades have landed — the last fill was Dec 22, and the signal is currently idle (0) with price around $47,173.
 
-**What changed vs last time.** Essentially nothing. The ledger count (39) and headline numbers are the same, and no new trade has resolved since the prior note — the latest entry (12-22, -5 bps) is the only December activity. The rolling 14-bet window still reads **+3.7 bps net** (57% win), but that reflects a favorable sub-sample, not a confirmed improvement.
+**What changed vs last time.** Essentially only the rolling-window figure drifted a touch (+3.7 → +2.9 bps). Trade count, cumulative PnL, and the flat signal are unchanged.
 
-**What the numbers do and don't tell us.** They tell us the strategy is behaving as designed: rare (only ~1-2% of candles trade), low-edge, and cost-sensitive. They do **not** tell us the edge has either broken down or recovered — 39 trades is far too few to distinguish real skill from noise around zero. A single large loser (e.g. the -36.7 bps fade on 11-14) heavily sways the mean. The split between a negative full ledger and a positive recent window is exactly the kind of small-sample wobble to expect.
+**What the numbers do and don't tell us.** A -68 bps cumulative tally sounds bad, but 39 trades is a thin sample for a signal whose gross edge is only ~4 bps and whose breakeven cost is ~3.9 bps — individual trades swing from -37 to +49 bps, so a handful of moves dominate the total. The positive 14-bet window and the negative full ledger are both well inside noise for a strategy this marginal. Neither proves edge nor proves breakdown.
 
-**Bottom line.** Still marginal-to-unprofitable after costs, as predicted — no evidence of accelerating degradation, so no alert. The signal is currently idle at $47k, well outside its historical trade band. Keep logging; don't read profit into the recent green window.
+**Bottom line.** This remains a marginal, probably-not-net-profitable signal exactly as validated — not a confirmed failure, just too thin and too close to breakeven to judge. The sample is also regime-skewed: trades clustered in the $77-86k band, while BTC now sits far below it. No action warranted; keep logging. No profit is implied or guaranteed.

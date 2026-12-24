@@ -502,3 +502,4 @@
 {"t": "2026-12-23 01:58 UTC", "headline": "39 trades net -1.75 bps/bet (-68 total), win 36% \u2014 marginal/negative as predicted; last 14 net +6 bps but sample tiny; signal idle at $47k.", "alert_level": "none"}
 {"t": "2026-12-23 13:13 UTC", "headline": "39 trades net -1.75 bps/bet (-68 total), win 36% \u2014 marginal/negative as predicted; last 13 net +2.7 bps; signal idle at $47k.", "alert_level": "none"}
 {"t": "2026-12-23 19:47 UTC", "headline": "39 trades net -1.75 bps/bet (-68 total), win 36%; rolling 14-bet window +3.7 bps net \u2014 marginal as predicted; signal idle at $47k.", "alert_level": "none"}
+{"t": "2026-12-24 02:17 UTC", "headline": "39 trades net -1.75 bps/bet (-68 total), win 36%; rolling 14-bet window still +2.9 bps net \u2014 marginal as expected; signal idle at $47k.", "alert_level": "none"}
