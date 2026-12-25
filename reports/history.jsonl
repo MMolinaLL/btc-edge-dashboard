@@ -507,3 +507,4 @@
 {"t": "2026-12-24 19:49 UTC", "headline": "39 trades net -1.75 bps/bet (-68 total), win 36%; rolling 15-bet window +4.9 bps net \u2014 marginal as expected, signal idle at $48.4k.", "alert_level": "none"}
 {"t": "2026-12-25 02:12 UTC", "headline": "39 trades net -1.75 bps/bet (-68 total), win 36%; last 14-bet window +3.9 bps net \u2014 unchanged, marginal, signal idle at $49.5k.", "alert_level": "none"}
 {"t": "2026-12-25 13:11 UTC", "headline": "39 trades net -1.75 bps/bet (-68 total), win 36%; recent 13-bet window +7.2 bps net \u2014 still marginal, signal active at $49.7k.", "alert_level": "none"}
+{"t": "2026-12-25 19:35 UTC", "headline": "40 trades net -1.71 bps/bet (-68.5 total), win 35%; last-5 window +9.1 bps net \u2014 still marginal, no live signal at $49.5k.", "alert_level": "none"}

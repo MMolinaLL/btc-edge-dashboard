@@ -1,13 +1,13 @@
-# 🟢 39 trades net -1.75 bps/bet (-68 total), win 36%; recent 13-bet window +7.2 bps net — still marginal, signal active at $49.7k.
+# 🟢 40 trades net -1.71 bps/bet (-68.5 total), win 35%; last-5 window +9.1 bps net — still marginal, no live signal at $49.5k.
 
-_Updated 2026-12-25 13:11 UTC · model claude-opus-4-8_
+_Updated 2026-12-25 19:35 UTC · model claude-opus-4-8_
 
-**Regime:** BTC near $49.7k, far below the $77-86k band where most logged trades fired; signal currently reads +1 (long/fade). Mean-reversion edge remains structurally marginal and edge-search survivors stay at 0.
+**Regime:** BTC at ~$49.5k, far below the $77-86k band where most logged trades fired; signal currently reads 0 (flat). Mean-reversion edge stays structurally marginal and edge-search survivors remain 0 at the 5 bps bar.
 
-**How it's doing.** Over the full live ledger of 39 resolved trades the strategy is slightly in the red: an average of **-1.75 bps per bet**, **-68 bps total**, with a low **35.9% win rate**. That is roughly consistent with the project's core finding — a tiny ~4 bps gross edge that likely doesn't survive realistic trading costs.
+**How it's doing.** Over the full live ledger of 40 resolved trades, the strategy is net **-1.71 bps per bet (-68.5 bps total)** with a **35% win rate**. That is modestly negative, which is broadly what you'd expect from a signal whose gross edge (~4 bps) sits right at its breakeven cost (~3.9 bps): once realistic costs are applied, it is likely not net-profitable.
 
-**What changed vs last time.** Little of substance. The most recent 13-bet window is **+7.2 bps net** (at an assumed 3 bps cost), an improvement over the prior window, but 13 bets is far too few to mean anything — a couple of lucky fades (e.g. the +48.7 and +25.9 bps hits) dominate. The signal is now reading **+1 (active)** rather than idle, though price at ~$49.7k sits well outside the $77–86k zone where most history was logged.
+**What changed vs last time.** Only one new trade resolved (39→40), a tiny -0.40 bps fade on 12-25. The headline numbers barely moved. The live signal has flipped from +1 to **0 (flat)** — nothing to trade right now. The recent 5-bet window reads +9.08 bps net, but that is far too small to mean anything.
 
-**What the numbers do and don't tell us.** They confirm the edge is **marginal and currently net-negative overall** — exactly as validation warned. They do *not* show a fresh breakdown: the recent window is positive, so there's no clear degradation to flag. Neither do they show profitability; a handful of large winners carry a mostly-losing set of trades.
+**What the numbers do and don't tell us.** 40 trades is still a thin sample for a signal that only fires on ~1-2% of candles. The low 35% win rate is not alarming by itself — mean-reversion often wins less than half the time but relies on a few large winners (e.g. +48.7 and +25.9 bps here). The honest read is that the realized total is slightly negative and consistent with 'marginal, probably unprofitable after costs,' not with a clean edge.
 
-**Bottom line.** No change to the honest verdict: this is a thin-sample, structurally marginal strategy with **zero edge-search survivors** at a 5 bps cost bar. Nothing here warrants an alert, but nothing suggests reliable profit either. Keep collecting data; don't act on the recent positive window.
+**Bottom line.** No degradation alert warranted — the result is in line with prior expectations, not a new breakdown. But there is no demonstrated profitable edge here, and the independent edge search still finds **0 survivors** at a 5 bps cost bar. Treat this as research, not a money-maker.
