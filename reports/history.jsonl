@@ -513,3 +513,4 @@
 {"t": "2026-12-26 18:39 UTC", "headline": "40 trades net -1.71 bps/bet (-68.5 total), win 35%; recent 4 bets +7.2. Marginal, mildly negative, still noise-dominated.", "alert_level": "none"}
 {"t": "2026-12-27 01:13 UTC", "headline": "40 trades net -1.71 bps/bet (-68.5 total), win 35%; last 4 bets +7.2. Marginal, mildly negative, still noise-dominated.", "alert_level": "none"}
 {"t": "2026-12-27 12:46 UTC", "headline": "40 resolved trades net -1.71 bps/bet (-68.5 total), win 35%; unchanged vs last check, still noise-dominated.", "alert_level": "none"}
+{"t": "2026-12-27 18:43 UTC", "headline": "40 resolved trades net -1.71 bps/bet (-68.5 total), win 35%; flat vs last check, still too thin to judge.", "alert_level": "none"}
