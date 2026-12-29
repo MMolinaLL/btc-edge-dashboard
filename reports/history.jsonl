@@ -516,3 +516,4 @@
 {"t": "2026-12-27 18:43 UTC", "headline": "40 resolved trades net -1.71 bps/bet (-68.5 total), win 35%; flat vs last check, still too thin to judge.", "alert_level": "none"}
 {"t": "2026-12-28 01:57 UTC", "headline": "40 resolved trades net -1.71 bps/bet (-68.5 total), win 35%; marginal-as-expected, still too thin to call degradation.", "alert_level": "none"}
 {"t": "2026-12-28 15:45 UTC", "headline": "40 trades net -1.71 bps/bet (-68.5 total), win 35%; marginal-as-expected, still too thin to judge.", "alert_level": "none"}
+{"t": "2026-12-29 04:08 UTC", "headline": "40 trades net -1.71 bps/bet (-68.5 total), win 35%; marginal-as-expected, still too thin to call broken.", "alert_level": "none"}

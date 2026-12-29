@@ -1,13 +1,13 @@
-# 🟢 40 trades net -1.71 bps/bet (-68.5 total), win 35%; marginal-as-expected, still too thin to judge.
+# 🟢 40 trades net -1.71 bps/bet (-68.5 total), win 35%; marginal-as-expected, still too thin to call broken.
 
-_Updated 2026-12-28 15:45 UTC · model claude-opus-4-8_
+_Updated 2026-12-29 04:08 UTC · model claude-opus-4-8_
 
-**Regime:** BTC ~$48.6k, far below the $77-86k band where nearly every logged trade fired; signal is 0 (no open position). Edge-search survivors remain 0 against the 5 bps bar, consistent with a structurally marginal edge.
+**Regime:** BTC ~$49.1k, well below the $77-86k band where nearly all logged trades fired; signal is 0 (no open position). Edge-search survivors remain 0 against the 5 bps bar, consistent with a structurally marginal edge.
 
-**How it's doing.** Essentially unchanged from last check. The full ledger still holds 40 resolved trades, netting **-1.71 bps per bet** (**-68.5 bps total**) with a **35% win rate**. The recent 2-bet window shows +25.88 net bps, but two trades tells us nothing — don't read into it.
+**How it's doing.** The live ledger stands at 40 resolved trades averaging **-1.71 bps per bet** (**-68.5 bps** cumulative), with a **35% win rate**. That's modestly negative, but remember this signal's validated gross edge was only ~4 bps against a ~3.9 bps breakeven cost — i.e. it was always expected to be roughly flat-to-slightly-negative after costs. Losing a bit is not yet evidence the edge *vanished*; it's consistent with the thin margin we already knew about.
 
-**What changed.** Little. No new resolved trades since the prior assessment; price has continued lower to ~$48.6k, well outside the $77-86k zone where almost all historical signals fired. The signal currently reads 0, so nothing is live.
+**What changed vs last time.** Essentially nothing. The ledger is still at 40 trades with the same -1.71 bps/-68.5 bps figures. The small 2-bet rolling window shows +25.88 bps net, but two bets tell us nothing — ignore it. BTC has drifted to ~$49.1k, far from the $77-86k zone where almost every historical trade triggered, and the signal is currently 0.
 
-**What the numbers do and don't tell us.** A -1.71 bps/bet result is exactly what you'd expect from a strategy whose gross edge (~4 bps) barely clears its ~3.9 bps breakeven cost: marginal, and probably not net-profitable after realistic costs. But 40 trades is a small, lumpy sample — the loss is driven by a few big misses (e.g. -36.7 bps on 2026-11-14) against a handful of large wins (+48.7, +25.9). That spread means the mean is noisy; we cannot statistically distinguish 'small negative edge' from 'no edge' yet. Independently, the edge search still finds **0 survivors** at the 5 bps bar.
+**What the numbers do and don't tell us.** With only 40 trades and large per-trade variance (individual results range from -37 to +49 bps), the uncertainty band easily spans zero. We cannot statistically distinguish 'small real loss' from 'noise around breakeven.' The edge search finding **0 survivors** at a 5 bps cost bar is the more durable signal: no version of this cleanly clears realistic costs.
 
-**Bottom line.** No new evidence of a *break* — the live results are consistent with a known-marginal, likely-unprofitable-after-cost strategy, not a sudden collapse. Sample is too thin to call degradation, and there's no guarantee of profit. Keep logging, don't scale up.
+**Bottom line.** Behaving as expected for a marginal, likely-not-net-profitable strategy. No degradation alarm warranted, but no profit should be expected or implied. Keep accumulating trades before drawing conclusions.
