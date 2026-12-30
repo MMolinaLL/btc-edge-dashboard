@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-30 13:46 UTC",
+  "updated": "2026-12-30 20:34 UTC",
   "source": "Coinbase",
-  "price": 48674.01,
+  "price": 48293.7,
   "signal": 0,
   "window": {
-    "bets": 4,
-    "win": 0.75,
-    "net_bps": 14.581,
-    "gross_bps": 17.581,
+    "bets": 3,
+    "win": 0.6667,
+    "net_bps": 5.296,
+    "gross_bps": 8.296,
     "cost_bps": 3.0
   },
   "ledger": {
