@@ -525,3 +525,4 @@
 {"t": "2026-12-31 13:59 UTC", "headline": "40 trades net -1.71 bps/bet (-68.5 total), win 35%; recent 7-bet window +10 bps is noise. Signal flat at BTC ~$50.9k.", "alert_level": "none"}
 {"t": "2026-12-31 20:51 UTC", "headline": "40 trades net -1.71 bps/bet (-68.5 total), win 35%; recent 9-bet window +12 bps is noise. Signal flat at BTC ~$49.1k.", "alert_level": "none"}
 {"t": "2027-01-01 02:29 UTC", "headline": "40 trades net -1.71 bps/bet (-68.5 total), win 35%; recent 11-bet +9.9 bps is noise. Signal flat, BTC ~$49.2k.", "alert_level": "none"}
+{"t": "2027-01-01 14:38 UTC", "headline": "40 trades net -1.71 bps/bet (-68.5 total), win 35%; last 10 bets +1.66 net (noise). Signal now long, BTC ~$48.8k.", "alert_level": "none"}
