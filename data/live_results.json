@@ -1,33 +1,23 @@
 {
-  "updated": "2027-01-01 14:37 UTC",
+  "updated": "2027-01-02 02:27 UTC",
   "source": "Coinbase",
-  "price": 48789.1,
-  "signal": 1,
+  "price": 47148.2,
+  "signal": 0,
   "window": {
-    "bets": 10,
-    "win": 0.7,
-    "net_bps": 1.657,
-    "gross_bps": 4.657,
+    "bets": 15,
+    "win": 0.7333,
+    "net_bps": 3.985,
+    "gross_bps": 6.985,
     "cost_bps": 3.0
   },
   "ledger": {
     "trades": 41,
-    "resolved": 40,
-    "win": 0.35,
-    "net_bps_mean": -1.713,
-    "total_bps": -68.5
+    "resolved": 41,
+    "win": 0.3659,
+    "net_bps_mean": -1.443,
+    "total_bps": -59.2
   },
   "recent_trades": [
-    {
-      "entry_time": "2026-08-21 21:30:00+00:00",
-      "resolve_time": "2026-08-21 21:35:00+00:00",
-      "signal": -1,
-      "entry_price": 78413.14,
-      "resolve_price": 78007.57,
-      "gross_bps": 51.72219860089644,
-      "pnl_bps": 48.72219860089644,
-      "source": "Coinbase"
-    },
     {
       "entry_time": "2026-08-21 21:50:00+00:00",
       "resolve_time": "2026-08-21 21:55:00+00:00",
@@ -216,6 +206,16 @@
       "resolve_price": 49635.92,
       "gross_bps": 2.6036313806088174,
       "pnl_bps": -0.3963686193911826,
+      "source": "Coinbase"
+    },
+    {
+      "entry_time": "2027-01-01 14:30:00+00:00",
+      "resolve_time": "2027-01-01 14:35:00+00:00",
+      "signal": 1,
+      "entry_price": 48735.94,
+      "resolve_price": 48796.07,
+      "gross_bps": 12.337917356266548,
+      "pnl_bps": 9.337917356266548,
       "source": "Coinbase"
     }
   ]
